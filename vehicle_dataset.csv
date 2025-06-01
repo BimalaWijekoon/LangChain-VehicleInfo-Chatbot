@@ -1,0 +1,181 @@
+make,model,year,type,engine,mpg_city,mpg_highway,price,features,description,price_category,fuel_efficiency,efficiency_category,full_description
+Toyota,Camry,2023,Sedan,2.5L 4-cylinder,28,39,25000,"Toyota Safety Sense 2.0, Apple CarPlay, Android Auto",The Toyota Camry is a reliable midsize sedan known for its fuel efficiency and spacious interior.,Budget,33.5,High efficiency,"
+        2023 Toyota Camry is a Sedan priced at $25,000.
+        Engine: 2.5L 4-cylinder
+        Fuel Economy: 28 city / 39 highway MPG
+        Price Category: Budget
+        Efficiency: High efficiency
+        Key Features: Toyota Safety Sense 2.0, Apple CarPlay, Android Auto
+        Description: The Toyota Camry is a reliable midsize sedan known for its fuel efficiency and spacious interior.
+        This vehicle offers 33.5 average MPG and falls in the budget price range.
+        "
+Honda,Accord,2023,Sedan,1.5L Turbo,32,42,26000,"Honda Sensing, Wireless phone charging, LED headlights",The Honda Accord offers excellent fuel economy and a refined driving experience.,Budget,37.0,High efficiency,"
+        2023 Honda Accord is a Sedan priced at $26,000.
+        Engine: 1.5L Turbo
+        Fuel Economy: 32 city / 42 highway MPG
+        Price Category: Budget
+        Efficiency: High efficiency
+        Key Features: Honda Sensing, Wireless phone charging, LED headlights
+        Description: The Honda Accord offers excellent fuel economy and a refined driving experience.
+        This vehicle offers 37.0 average MPG and falls in the budget price range.
+        "
+BMW,3 Series,2023,Sedan,2.0L Twin-turbo,26,36,42000,"BMW iDrive, Premium sound system, Leather seats","The BMW 3 Series combines luxury, performance, and advanced technology.",Mid-range,31.0,High efficiency,"
+        2023 BMW 3 Series is a Sedan priced at $42,000.
+        Engine: 2.0L Twin-turbo
+        Fuel Economy: 26 city / 36 highway MPG
+        Price Category: Mid-range
+        Efficiency: High efficiency
+        Key Features: BMW iDrive, Premium sound system, Leather seats
+        Description: The BMW 3 Series combines luxury, performance, and advanced technology.
+        This vehicle offers 31.0 average MPG and falls in the mid-range price range.
+        "
+Ford,Explorer,2023,SUV,2.3L EcoBoost,21,28,35000,"Ford Co-Pilot360, SYNC 4, Third-row seating",The Ford Explorer is a versatile three-row SUV perfect for families.,Mid-range,24.5,Moderate efficiency,"
+        2023 Ford Explorer is a SUV priced at $35,000.
+        Engine: 2.3L EcoBoost
+        Fuel Economy: 21 city / 28 highway MPG
+        Price Category: Mid-range
+        Efficiency: Moderate efficiency
+        Key Features: Ford Co-Pilot360, SYNC 4, Third-row seating
+        Description: The Ford Explorer is a versatile three-row SUV perfect for families.
+        This vehicle offers 24.5 average MPG and falls in the mid-range price range.
+        "
+Toyota,RAV4,2023,SUV,2.5L 4-cylinder,27,35,30000,"Toyota Safety Sense 2.0, All-wheel drive, Cargo space",The Toyota RAV4 is a compact SUV known for reliability and off-road capability.,Mid-range,31.0,High efficiency,"
+        2023 Toyota RAV4 is a SUV priced at $30,000.
+        Engine: 2.5L 4-cylinder
+        Fuel Economy: 27 city / 35 highway MPG
+        Price Category: Mid-range
+        Efficiency: High efficiency
+        Key Features: Toyota Safety Sense 2.0, All-wheel drive, Cargo space
+        Description: The Toyota RAV4 is a compact SUV known for reliability and off-road capability.
+        This vehicle offers 31.0 average MPG and falls in the mid-range price range.
+        "
+Tesla,Model Y,2023,Electric SUV,Electric Motors,131,117,55000,"Autopilot, Over-the-air updates, Supercharger network",The Tesla Model Y is an all-electric SUV with cutting-edge technology and impressive range.,Premium,124.0,Excellent efficiency,"
+        2023 Tesla Model Y is a Electric SUV priced at $55,000.
+        Engine: Electric Motors
+        Fuel Economy: 131 city / 117 highway MPG
+        Price Category: Premium
+        Efficiency: Excellent efficiency
+        Key Features: Autopilot, Over-the-air updates, Supercharger network
+        Description: The Tesla Model Y is an all-electric SUV with cutting-edge technology and impressive range.
+        This vehicle offers 124.0 average MPG and falls in the premium price range.
+        "
+Ford,F-150,2023,Truck,3.5L EcoBoost V6,20,26,35000,"Pro Trailer Backup Assist, SYNC 4, Mobile generator",The Ford F-150 is America's best-selling truck with impressive towing capacity.,Mid-range,23.0,Moderate efficiency,"
+        2023 Ford F-150 is a Truck priced at $35,000.
+        Engine: 3.5L EcoBoost V6
+        Fuel Economy: 20 city / 26 highway MPG
+        Price Category: Mid-range
+        Efficiency: Moderate efficiency
+        Key Features: Pro Trailer Backup Assist, SYNC 4, Mobile generator
+        Description: The Ford F-150 is America's best-selling truck with impressive towing capacity.
+        This vehicle offers 23.0 average MPG and falls in the mid-range price range.
+        "
+Chevrolet,Silverado 1500,2023,Truck,5.3L V8,16,22,34000,"Chevy Safety Assist, Bed View Camera, Wireless charging",The Chevrolet Silverado 1500 offers strong performance and advanced safety features.,Mid-range,19.0,Low efficiency,"
+        2023 Chevrolet Silverado 1500 is a Truck priced at $34,000.
+        Engine: 5.3L V8
+        Fuel Economy: 16 city / 22 highway MPG
+        Price Category: Mid-range
+        Efficiency: Low efficiency
+        Key Features: Chevy Safety Assist, Bed View Camera, Wireless charging
+        Description: The Chevrolet Silverado 1500 offers strong performance and advanced safety features.
+        This vehicle offers 19.0 average MPG and falls in the mid-range price range.
+        "
+Porsche,911,2023,Sports Car,3.0L Twin-turbo,20,27,100000,"Porsche Communication Management, Sport Chrono, PASM",The Porsche 911 is an iconic sports car with exceptional performance and handling.,Luxury,23.5,Moderate efficiency,"
+        2023 Porsche 911 is a Sports Car priced at $100,000.
+        Engine: 3.0L Twin-turbo
+        Fuel Economy: 20 city / 27 highway MPG
+        Price Category: Luxury
+        Efficiency: Moderate efficiency
+        Key Features: Porsche Communication Management, Sport Chrono, PASM
+        Description: The Porsche 911 is an iconic sports car with exceptional performance and handling.
+        This vehicle offers 23.5 average MPG and falls in the luxury price range.
+        "
+Chevrolet,Corvette,2023,Sports Car,6.2L V8,15,27,65000,"Performance Data Recorder, Magnetic Ride Control, Carbon fiber",The Chevrolet Corvette is a mid-engine sports car with incredible performance value.,Premium,21.0,Moderate efficiency,"
+        2023 Chevrolet Corvette is a Sports Car priced at $65,000.
+        Engine: 6.2L V8
+        Fuel Economy: 15 city / 27 highway MPG
+        Price Category: Premium
+        Efficiency: Moderate efficiency
+        Key Features: Performance Data Recorder, Magnetic Ride Control, Carbon fiber
+        Description: The Chevrolet Corvette is a mid-engine sports car with incredible performance value.
+        This vehicle offers 21.0 average MPG and falls in the premium price range.
+        "
+Tesla,Model 3,2023,Electric Sedan,Electric Motors,142,132,40000,"Autopilot, Supercharger network, Mobile app control",The Tesla Model 3 is a popular electric sedan with impressive range and technology.,Mid-range,137.0,Excellent efficiency,"
+        2023 Tesla Model 3 is a Electric Sedan priced at $40,000.
+        Engine: Electric Motors
+        Fuel Economy: 142 city / 132 highway MPG
+        Price Category: Mid-range
+        Efficiency: Excellent efficiency
+        Key Features: Autopilot, Supercharger network, Mobile app control
+        Description: The Tesla Model 3 is a popular electric sedan with impressive range and technology.
+        This vehicle offers 137.0 average MPG and falls in the mid-range price range.
+        "
+Nissan,Leaf,2023,Electric Hatchback,Electric Motor,123,99,32000,"ProPILOT Assist, e-Pedal, NissanConnect",The Nissan Leaf is an affordable electric vehicle with proven reliability.,Mid-range,111.0,Excellent efficiency,"
+        2023 Nissan Leaf is a Electric Hatchback priced at $32,000.
+        Engine: Electric Motor
+        Fuel Economy: 123 city / 99 highway MPG
+        Price Category: Mid-range
+        Efficiency: Excellent efficiency
+        Key Features: ProPILOT Assist, e-Pedal, NissanConnect
+        Description: The Nissan Leaf is an affordable electric vehicle with proven reliability.
+        This vehicle offers 111.0 average MPG and falls in the mid-range price range.
+        "
+Mercedes-Benz,S-Class,2023,Luxury Sedan,3.0L Twin-turbo,23,32,110000,"MBUX, Air suspension, Massaging seats, Burmester sound",The Mercedes-Benz S-Class represents the pinnacle of luxury and technology.,Luxury,27.5,Moderate efficiency,"
+        2023 Mercedes-Benz S-Class is a Luxury Sedan priced at $110,000.
+        Engine: 3.0L Twin-turbo
+        Fuel Economy: 23 city / 32 highway MPG
+        Price Category: Luxury
+        Efficiency: Moderate efficiency
+        Key Features: MBUX, Air suspension, Massaging seats, Burmester sound
+        Description: The Mercedes-Benz S-Class represents the pinnacle of luxury and technology.
+        This vehicle offers 27.5 average MPG and falls in the luxury price range.
+        "
+Audi,A8,2023,Luxury Sedan,3.0L Turbo V6,22,31,85000,"Virtual Cockpit, quattro AWD, Bang & Olufsen audio",The Audi A8 combines cutting-edge technology with luxurious comfort.,Luxury,26.5,Moderate efficiency,"
+        2023 Audi A8 is a Luxury Sedan priced at $85,000.
+        Engine: 3.0L Turbo V6
+        Fuel Economy: 22 city / 31 highway MPG
+        Price Category: Luxury
+        Efficiency: Moderate efficiency
+        Key Features: Virtual Cockpit, quattro AWD, Bang & Olufsen audio
+        Description: The Audi A8 combines cutting-edge technology with luxurious comfort.
+        This vehicle offers 26.5 average MPG and falls in the luxury price range.
+        "
+Honda,Civic,2023,Compact Car,2.0L 4-cylinder,32,42,24000,"Honda Sensing, Apple CarPlay, LED lighting",The Honda Civic is a practical compact car with excellent fuel economy.,Budget,37.0,High efficiency,"
+        2023 Honda Civic is a Compact Car priced at $24,000.
+        Engine: 2.0L 4-cylinder
+        Fuel Economy: 32 city / 42 highway MPG
+        Price Category: Budget
+        Efficiency: High efficiency
+        Key Features: Honda Sensing, Apple CarPlay, LED lighting
+        Description: The Honda Civic is a practical compact car with excellent fuel economy.
+        This vehicle offers 37.0 average MPG and falls in the budget price range.
+        "
+Toyota,Corolla,2023,Compact Car,2.0L 4-cylinder,31,40,23000,"Toyota Safety Sense 2.0, Wireless charging, Premium audio",The Toyota Corolla is a reliable and fuel-efficient compact sedan.,Budget,35.5,High efficiency,"
+        2023 Toyota Corolla is a Compact Car priced at $23,000.
+        Engine: 2.0L 4-cylinder
+        Fuel Economy: 31 city / 40 highway MPG
+        Price Category: Budget
+        Efficiency: High efficiency
+        Key Features: Toyota Safety Sense 2.0, Wireless charging, Premium audio
+        Description: The Toyota Corolla is a reliable and fuel-efficient compact sedan.
+        This vehicle offers 35.5 average MPG and falls in the budget price range.
+        "
+Toyota,Prius,2023,Hybrid,1.8L Hybrid,54,50,28000,"Toyota Safety Sense 2.0, Qi wireless charging, JBL audio",The Toyota Prius is the most fuel-efficient hybrid vehicle available.,Budget,52.0,Excellent efficiency,"
+        2023 Toyota Prius is a Hybrid priced at $28,000.
+        Engine: 1.8L Hybrid
+        Fuel Economy: 54 city / 50 highway MPG
+        Price Category: Budget
+        Efficiency: Excellent efficiency
+        Key Features: Toyota Safety Sense 2.0, Qi wireless charging, JBL audio
+        Description: The Toyota Prius is the most fuel-efficient hybrid vehicle available.
+        This vehicle offers 52.0 average MPG and falls in the budget price range.
+        "
+Honda,Insight,2023,Hybrid,1.5L Hybrid,55,49,26000,"Honda Sensing, EV mode, Remote engine start",The Honda Insight offers excellent fuel economy in a stylish package.,Budget,52.0,Excellent efficiency,"
+        2023 Honda Insight is a Hybrid priced at $26,000.
+        Engine: 1.5L Hybrid
+        Fuel Economy: 55 city / 49 highway MPG
+        Price Category: Budget
+        Efficiency: Excellent efficiency
+        Key Features: Honda Sensing, EV mode, Remote engine start
+        Description: The Honda Insight offers excellent fuel economy in a stylish package.
+        This vehicle offers 52.0 average MPG and falls in the budget price range.
+        "
