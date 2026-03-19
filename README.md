@@ -1,285 +1,250 @@
-# 🚗 Advanced Vehicle Chatbot
+# 🚗 LangChain VehicleInfo Chatbot
 
-An AI-powered vehicle assistant that learns from datasets using vector embeddings and similarity search, replacing traditional rule-based systems with modern machine learning approaches.
+An AI-powered vehicle assistant that uses semantic embeddings and vector similarity search to answer vehicle questions, compare models, and provide recommendations.
 
-## 🌟 Features
+This project includes:
+- A **Streamlit web app** for interactive chat and analytics
+- A **CLI launcher** for installing dependencies, running tests, and starting interfaces
+- A **vector database layer** (ChromaDB + Sentence Transformers)
+- A **sample vehicle dataset + FAQ knowledge base**
 
-### 🤖 **AI-Powered Intelligence**
-- **Vector Embeddings**: Uses sentence transformers to create semantic embeddings of vehicle data
-- **Similarity Search**: ChromaDB vector database for intelligent content retrieval
-- **Learning System**: Learns from vehicle datasets instead of pre-defined rules
-- **Context Awareness**: Remembers conversation history and user preferences
+---
 
-### 🚙 **Vehicle Intelligence**
-- **Smart Recommendations**: Personalized vehicle suggestions based on user preferences
-- **Comparison Analysis**: Compare multiple vehicles across various dimensions
-- **Specification Lookup**: Detailed vehicle specifications and features
-- **Budget Analysis**: Price-aware recommendations with budget considerations
+## 📌 Table of Contents
+- [Overview](#-overview)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [How to Run](#-how-to-run)
+- [Testing](#-testing)
+- [How It Works](#-how-it-works)
+- [Known Limitations](#-known-limitations)
+- [Troubleshooting](#-troubleshooting)
+- [Contributing](#-contributing)
+- [License](#-license)
 
-### 💻 **Multiple Interfaces**
-- **Web Interface**: Modern Streamlit dashboard with analytics
-- **CLI Interface**: Command-line chat for developers
-- **Python API**: Direct integration into other applications
+---
 
-### 📊 **Analytics Dashboard**
-- Vehicle dataset analytics and visualizations
-- Real-time search performance metrics
-- Conversation analytics and user preferences tracking
+## 🔍 Overview
 
-## 🏗️ Technology Stack
+The chatbot combines:
+1. **Dataset-driven knowledge** (vehicle specs + FAQ entries)
+2. **Vector embeddings** for semantic understanding
+3. **Similarity search** to retrieve relevant context
+4. **Intent detection + preference extraction** to tailor responses
 
-- **AI/ML**: Sentence Transformers, ChromaDB, Scikit-learn
-- **Data Processing**: Pandas, NumPy
-- **Web Interface**: Streamlit, Plotly
-- **Vector Database**: ChromaDB with persistent storage
-- **Embeddings**: all-MiniLM-L6-v2 model for efficient semantic search
+Unlike static rule-based bots, it retrieves semantically related content from a vector store and formats answers based on user intent (recommendation, comparison, specifications, or general query).
 
-## 🚀 Quick Start
+---
 
-### Prerequisites
-- Python 3.8+
-- Virtual environment (recommended)
+## ✨ Features
 
-### Installation
+### AI & Retrieval
+- Semantic search using `sentence-transformers`
+- Persistent vector storage via `ChromaDB`
+- FAQ and vehicle knowledge retrieval
+- Context-aware responses and conversation tracking
 
-1. **Clone or navigate to the project directory:**
-```bash
-cd "g:\Langchain chatbot"
-```
+### Vehicle Assistant Capabilities
+- Vehicle recommendations based on user needs
+- Side-by-side comparison style outputs
+- Specification and fuel-efficiency lookups
+- Budget-aware guidance from extracted preferences
 
-2. **Activate your virtual environment:**
-```bash
-# Windows
-langchain_env\Scripts\activate
+### User Interfaces
+- **Streamlit UI** with:
+  - Chat assistant
+  - Vector search explorer
+  - Dataset analytics
+  - System stats
+- **CLI launcher** (`run_chatbot.py`) for common workflows
 
-# Linux/Mac
-source langchain_env/bin/activate
-```
+---
 
-3. **Install additional dependencies:**
-```bash
-pip install streamlit plotly python-dotenv tqdm
-```
+## 🧰 Tech Stack
 
-4. **Run the setup script:**
-```bash
-python setup.py
-```
+- **Language:** Python
+- **NLP/Embeddings:** Sentence Transformers, Transformers, Torch
+- **Vector DB:** ChromaDB
+- **Data Processing:** Pandas, NumPy, scikit-learn
+- **UI:** Streamlit, Plotly
+- **Data Collection Utilities:** requests, BeautifulSoup4
 
-### Usage
+See pinned and minimum versions in [`requirements.txt`](./requirements.txt).
 
-#### 🌐 Web Interface (Recommended)
-```bash
-streamlit run streamlit_app.py
-```
-Then open your browser to `http://localhost:8501`
-
-#### 💻 Command Line Interface
-```bash
-python cli_interface.py
-```
-
-#### 🐍 Python API
-```python
-from advanced_vehicle_chatbot import AdvancedVehicleChatbot
-from vector_database import VectorDatabase
-
-# Initialize
-vector_db = VectorDatabase()
-chatbot = AdvancedVehicleChatbot(vector_db)
-
-# Chat
-response = chatbot.generate_response("Recommend a fuel efficient sedan")
-print(response)
-```
-
-## 💬 Example Queries
-
-Try these queries to see the AI in action:
-
-```
-🚗 Vehicle Recommendations:
-• "Recommend a fuel efficient sedan under $30,000"
-• "What's the best family SUV?"
-• "Show me electric vehicles"
-• "I need a luxury car with good performance"
-
-🔍 Comparisons:
-• "Compare Tesla Model 3 vs Honda Accord"
-• "What's the difference between Toyota RAV4 and Ford Explorer?"
-
-🎯 Specific Needs:
-• "Best truck for towing"
-• "Most reliable hybrid cars"
-• "Cheapest cars with good safety features"
-```
+---
 
 ## 📁 Project Structure
 
+```text
+LangChain-VehicleInfo-Chatbot/
+├── advanced_vehicle_chatbot.py   # Chatbot logic (intent, preference extraction, responses)
+├── vector_database.py            # ChromaDB manager and similarity search
+├── vehicle_data_collector.py     # Sample dataset creation/loading + FAQ data
+├── streamlit_app.py              # Streamlit web app
+├── run_chatbot.py                # CLI menu launcher
+├── test_advanced_chatbot.py      # End-to-end style test script
+├── vehicle_dataset.csv           # Sample vehicle dataset
+├── requirements.txt              # Python dependencies
+└── README.md
 ```
-g:\Langchain chatbot/
-├── 📄 advanced_vehicle_chatbot.py    # Main AI chatbot logic
-├── 📄 vector_database.py             # ChromaDB vector database manager
-├── 📄 vehicle_data_collector.py      # Dataset creation and management
-├── 📄 streamlit_app.py               # Web interface application
-├── 📄 cli_interface.py               # Command line interface
-├── 📄 setup.py                       # Setup and installation script
-├── 📄 requirements.txt               # Python dependencies
-├── 📄 README.md                      # This file
-├── 📊 vehicle_dataset.csv            # Vehicle data (created by setup)
-├── 🗂️ chroma_db/                     # Vector database storage
-└── 🗂️ langchain_env/                 # Virtual environment
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Python **3.8+**
+- `pip`
+- Recommended: virtual environment
+
+### 1) Clone and enter project
+
+```bash
+git clone https://github.com/BimalaWijekoon/LangChain-VehicleInfo-Chatbot.git
+cd LangChain-VehicleInfo-Chatbot
 ```
+
+### 2) Create and activate virtual environment
+
+```bash
+# Linux / macOS
+python -m venv .venv
+source .venv/bin/activate
+
+# Windows (PowerShell)
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3) Install dependencies
+
+```bash
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ How to Run
+
+### Option A: Streamlit web app (recommended)
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Then open the local URL shown in terminal (usually `http://localhost:8501`).
+
+### Option B: Interactive console chatbot
+
+```bash
+python advanced_vehicle_chatbot.py
+```
+
+### Option C: Menu-driven launcher
+
+```bash
+python run_chatbot.py
+```
+
+The launcher provides options to:
+1. Install requirements
+2. Run tests
+3. Run console chatbot
+4. Run Streamlit app
+
+---
+
+## 🧪 Testing
+
+This repository uses a script-based test flow:
+
+```bash
+python test_advanced_chatbot.py
+```
+
+The test script validates:
+- Initialization of vector database + chatbot
+- Intent detection behavior
+- Preference extraction and response generation
+- Vehicle and FAQ search retrieval
+
+> Note: There is currently no `pytest`-based test suite; tests are executed through the script above.
+
+---
 
 ## 🧠 How It Works
 
-### 1. **Data Collection**
-- Vehicle specifications, features, and descriptions
-- FAQ data for common questions
-- Comprehensive dataset with 15+ vehicles across categories
+1. **Data Loading**
+   - Vehicle data is loaded from CSV or generated from built-in sample records.
+   - FAQ entries are defined in `VEHICLE_FAQ_DATA`.
 
-### 2. **Vector Embeddings**
-- Convert text descriptions to high-dimensional vectors
-- Use sentence-transformers for semantic understanding
-- Store embeddings in ChromaDB for fast similarity search
+2. **Embedding + Indexing**
+   - Documents are embedded using `all-MiniLM-L6-v2`.
+   - Vehicle and FAQ records are stored in a Chroma collection.
 
-### 3. **Smart Retrieval**
-- User queries converted to vectors
-- Similarity search finds most relevant vehicles/information
-- Context-aware responses based on retrieved data
+3. **Query Processing**
+   - User input is analyzed for intent and preferences.
+   - Semantic retrieval pulls relevant vehicles/FAQs.
 
-### 4. **Intelligent Response**
-- Combines retrieved information with conversation context
-- Learns user preferences over time
-- Provides personalized recommendations
+4. **Response Generation**
+   - Response handler formats recommendation, comparison, spec, or general answer.
+   - Conversation history and learned preferences are retained in session memory.
 
-## 🔧 Advanced Configuration
+---
 
-### Custom Dataset
-Replace the sample dataset in `vehicle_data_collector.py`:
+## ⚠️ Known Limitations
 
-```python
-# Add your own vehicle data
-vehicles_data = [
-    {
-        "make": "YourMake", 
-        "model": "YourModel",
-        "year": 2024,
-        # ... more fields
-    }
-]
+- Some file paths in source code use Windows-style defaults (for dataset/vector persistence).
+- Initial dependency installation can be heavy due to ML packages (`torch`, `transformers`, `sentence-transformers`).
+- Data is sample/demo data and not connected to live automotive APIs.
+
+---
+
+## 🛠️ Troubleshooting
+
+### `ModuleNotFoundError` (e.g., `chromadb`, `streamlit`)
+
+Install dependencies in the active environment:
+
+```bash
+pip install -r requirements.txt
 ```
 
-### Vector Database Settings
-Modify `vector_database.py` for different embedding models:
+### Streamlit command not found
 
-```python
-# Change embedding model
-self.embedding_model_name = "all-mpnet-base-v2"  # More accurate but slower
-# or
-self.embedding_model_name = "all-MiniLM-L6-v2"  # Faster but less accurate
+Use module form:
+
+```bash
+python -m streamlit run streamlit_app.py
 ```
 
-### Web Interface Customization
-Customize the Streamlit interface in `streamlit_app.py`:
-- Add new pages
-- Modify styling
-- Add custom analytics
+### Slow first startup
 
-## 📊 Analytics Features
+First run may take longer while models are downloaded and cached.
 
-The web interface provides:
-- **Vehicle Statistics**: Price distributions, fuel efficiency metrics
-- **Search Analytics**: Vector similarity scores, query performance
-- **Conversation Insights**: User preferences, interaction patterns
-- **Database Metrics**: Document counts, embedding model info
+### Vector DB reset
 
-## 🔍 Vector Search Capabilities
+If you need to clear stored vector data:
 
-### Search Types
-- **Semantic Search**: Understanding meaning, not just keywords
-- **Filtered Search**: Search within specific categories (vehicles vs FAQs)
-- **Similarity Scoring**: Confidence levels for search results
-- **Multi-modal**: Search across different data types
-
-### Search Examples
-```python
-# Search for vehicles
-results = vector_db.search_vehicles("economical family car")
-
-# Search FAQs
-results = vector_db.search_faq("fuel efficiency tips")
-
-# General search
-results = vector_db.search_similar("luxury performance")
+```bash
+python -c "from vector_database import VectorDatabase; VectorDatabase().clear_collection()"
 ```
 
-## 🚦 Performance
-
-- **Fast Initialization**: < 30 seconds on modern hardware
-- **Quick Responses**: < 2 seconds for most queries
-- **Scalable**: Handles thousands of vehicles efficiently
-- **Memory Efficient**: Optimized for local deployment
-
-## 🔄 Future Enhancements
-
-- [ ] Real-time vehicle data integration (APIs)
-- [ ] Multi-language support
-- [ ] Voice interface integration
-- [ ] Advanced filtering and sorting
-- [ ] User account management
-- [ ] Integration with vehicle dealership APIs
-- [ ] Mobile application
-- [ ] Advanced analytics and reporting
+---
 
 ## 🤝 Contributing
 
 1. Fork the repository
 2. Create a feature branch
-3. Add your improvements
-4. Test thoroughly
-5. Submit a pull request
-
-## 📝 License
-
-This project is for educational and demonstration purposes. Vehicle data is simulated for training the AI system.
-
-## 🛠️ Troubleshooting
-
-### Common Issues
-
-**Installation Problems:**
-```bash
-# If packages fail to install
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-**ChromaDB Issues:**
-```bash
-# Clear database if corrupted
-python -c "from vector_database import VectorDatabase; VectorDatabase().clear_collection()"
-```
-
-**Memory Issues:**
-- Use smaller embedding model: `all-MiniLM-L6-v2`
-- Reduce dataset size in `vehicle_data_collector.py`
-
-### Performance Tips
-- Use SSD storage for vector database
-- Increase RAM for better performance
-- Use GPU if available (PyTorch will auto-detect)
-
-## 📞 Support
-
-For issues, questions, or suggestions:
-1. Check the troubleshooting section
-2. Review the example code
-3. Test with smaller datasets first
-4. Check system requirements
+3. Make focused changes
+4. Validate by running `python test_advanced_chatbot.py`
+5. Open a pull request
 
 ---
 
-**🎯 Built with Modern AI**: This chatbot demonstrates how vector embeddings and similarity search can replace traditional rule-based systems, creating more intelligent and flexible conversational AI.
-#   L a n g C h a i n - V e h i c l e I n f o - C h a t b o t  
- 
+## 📝 License
+
+This project is for educational and demonstration purposes. Vehicle data in this repository is simulated sample data.
